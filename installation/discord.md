@@ -23,7 +23,7 @@ Set your local.json with the following options:
 | guilds | \[ "id" \] | Array of Discord servers Poracle will be a member of |
 | channels | Array of channel IDs where users can register in |
 | userRole |  | Array of role IDs where users are automatically registered with |
-| admins | \[ "yourid" \] | Array of IDs of administrators |
+| admins | \[ "yourid" \] | Array of IDs of administrators (User ID's, not Role ID's!)|
 | prefix | "!" | Symbol to use as command prefix |
 
 # Start Poracle
